@@ -15,3 +15,9 @@ Este usuario no tendrá permisos de superuser, podrá crear bases de datos, here
         ```
     - QueryTool en pgAdmin4:
       ![Instrucciones para crear base de datos en pgAdmin4](https://github.com/christopher-pedraza/segnaventuras/assets/62347713/99eaaf08-3bdc-47b9-b7f5-7d1896403c36)
+
+
+
+***
+NOTA POSTERIOR:
+El schema default cuando creas una base de datos es `public`
