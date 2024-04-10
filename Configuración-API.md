@@ -22,3 +22,15 @@ npx prisma migrate reset
 ```
 npm run start
 ```
+
+
+
+***
+
+NOTA POSTERIOR:
+
+Configurando nuevamente la API y BD, antes de correr el paso 3 tuve que instalar prisma:
+```
+npm i prisma
+npm i @prisma/client
+```
