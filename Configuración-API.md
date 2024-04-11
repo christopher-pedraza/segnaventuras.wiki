@@ -3,7 +3,8 @@
 1. En la carpeta de backend/ crea un archivo ```.env``` y coloca las siguientes líneas (utiliza el usuario que acabas de crear):
 ```
 PORT = 3000
-DATABASE_URL="postgresql://[USUARIO]:[CONTRASEÑA]@localhost:[PUERTO_BD]/[NOMBRE_BASE_DATOS]?schema=[NOMBRE_SCHEMA]"
+DATABASE_URL=postgresql://[USUARIO]:[CONTRASEÑA]@localhost:[PUERTO_BD]/[NOMBRE_BASE_DATOS]?schema=[NOMBRE_SCHEMA]
+TOKEN_SECRET=[secret]
 ```
 
 2. Abre una terminal/ventana de comandos en la carpeta backend/ y corre el siguiente comando para instalar todas las dependencias necesarias para el API
